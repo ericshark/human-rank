@@ -4,7 +4,7 @@ Updated October 23, 2026 (America/New_York). The product and implementation plan
 
 ## Checkout and handoff
 
-The current checkout is `/home/eric/GitHub/interactive/human-benchmark`. The earlier handoff path `/home/eric/GitHub/games/human-benchmark` does not exist on this host. No `AGENTS.md` file was found in this checkout or its ancestor directories; the owner's supplied global instructions govern this work.
+This handoff applies to the HumanRank repository. Commands run from its checkout root.
 
 The previous committed baseline was `0df21ae` (`feat: build twelve-game local HumanRank arcade and personal profiles`), following the approved-plan commit `70c4260`. This stabilization change includes the previously uncommitted backend, statistics, tests, documentation, and local polish. Nothing has been pushed or publicly deployed. Use `git log -1` to identify the completed stabilization commit without embedding a self-referential hash here.
 
